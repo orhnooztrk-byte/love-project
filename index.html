@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bizim Hikâyemiz 💚</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lockScreen" class="screen">
+  <h1>🔐 Küçük Bir Soru</h1>
+  <p>İlk öpücüğümüzün tarihi?</p>
+  <input type="text" id="password" placeholder="19/12/2021">
+  <button onclick="checkPassword()">Devam 💚</button>
+  <p id="error"></p>
+</div>
+
+<div id="gameScreen" class="screen hidden">
+  <h2>💚 Kalpleri Yakala</h2>
+  <p>Skor: <span id="score">0</span></p>
+  <canvas id="gameCanvas"></canvas>
+</div>
+<!-- WRAPPED EKRAN -->
+<div id="wrappedScreen" class="screen hidden" onclick="nextSlide()">
+  <h1 id="wrappedText"></h1>
+  <p class="hint">Dokun →</p>
+</div>
+
+<!-- FİNAL -->
+<div id="finalScreen" class="screen hidden">
+  <h1>❤️ 4. Yılımız Kutlu Olsun ❤️</h1>
+  <p class="final-text">
+    Seni bir yıl daha kalbimin en derinlerinde sakladım,<br>
+    bin yıl daha orada tutarım.
+  </p>
+
+  <audio autoplay controls>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <canvas id="confetti"></canvas>
+</div>
+
+
+<!-- JS DOSYALARI -->
+<script src="script.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
